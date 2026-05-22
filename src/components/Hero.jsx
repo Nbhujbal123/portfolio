@@ -147,7 +147,7 @@ export default function Hero() {
                 <img
                   src="/profile.jpg"
                   alt="Nikhil Bhujbal"
-                  className="w-full h-full object-cover"
+                  className="w-full object-cover"
                 />
               </div>
 
