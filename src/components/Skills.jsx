@@ -3,7 +3,7 @@ import {
   FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaGithub, FaFigma, FaDatabase,
 } from 'react-icons/fa'
 import {
-  SiTailwindcss, SiExpress, SiMongodb, SiPostman, SiNetlify, SiDjango,
+  SiTailwindcss, SiExpress, SiMongodb, SiPostman, SiNetlify,
 } from 'react-icons/si'
 import { VscVscode } from 'react-icons/vsc'
 
@@ -27,7 +27,6 @@ const groups = [
     skills: [
       { name: 'Node.js', icon: <FaNodeJs size={28} className="text-green-600" /> },
       { name: 'Express.js', icon: <SiExpress size={28} className="text-gray-700" /> },
-      { name: 'Django', icon: <SiDjango size={28} className="text-green-700" /> },
       { name: 'REST API', icon: <FaDatabase size={28} className="text-[#4F46E5]" /> },
     ],
   },
@@ -37,7 +36,6 @@ const groups = [
     bg: '#ECFDF5',
     skills: [
       { name: 'MongoDB', icon: <SiMongodb size={28} className="text-green-600" /> },
-      { name: 'PostgreSQL', icon: <FaDatabase size={28} className="text-blue-700" /> },
     ],
   },
   {
