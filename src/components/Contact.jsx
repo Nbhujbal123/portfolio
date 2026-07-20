@@ -12,13 +12,13 @@ const contactInfo = [
   {
     icon: <FaPhone size={18} />,
     label: 'Phone',
-    value: '+91 76667 56419',
+    value: '+91 7666756419',
     href: 'tel:+917666756419',
   },
   {
     icon: <FaMapMarkerAlt size={18} />,
     label: 'Location',
-    value: 'Nagpur, Maharashtra, India',
+    value: 'Pune, Maharashtra, India',
     href: null,
   },
   {
@@ -62,7 +62,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-24 bg-[#F9FAFB]">
+    <section id="contact" className="py-24 bg-[#0F172A]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Heading */}
@@ -73,15 +73,15 @@ export default function Contact() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <p className="text-[#4F46E5] font-semibold text-sm uppercase tracking-widest mb-2">
+          <p className="text-[#2563EB] font-semibold text-sm uppercase tracking-widest mb-2">
             Get in touch
           </p>
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#111827] mb-4">
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
             Contact Me
           </h2>
-          <div className="w-16 h-1 bg-gradient-to-r from-[#4F46E5] to-[#06B6D4] rounded-full mx-auto mb-4" />
-          <p className="text-[#6B7280] text-sm max-w-md mx-auto">
-            Have a project in mind or want to collaborate? Feel free to reach out — I&apos;d love to connect!
+          <div className="w-16 h-1 bg-gradient-to-r from-[#2563EB] to-[#06B6D4] rounded-full mx-auto mb-4" />
+          <p className="text-[#94A3B8] text-sm max-w-md mx-auto">
+            Have a project in mind or want to collaborate? Feel free to reach out — I'd love to connect!
           </p>
         </motion.div>
 
@@ -94,10 +94,10 @@ export default function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h3 className="text-xl font-bold text-[#111827] mb-6">Let&apos;s Connect</h3>
-            <p className="text-[#6B7280] text-sm leading-relaxed mb-8">
+            <h3 className="text-xl font-bold text-white mb-6">Let's Connect</h3>
+            <p className="text-[#94A3B8] text-sm leading-relaxed mb-8">
               I am open to freelance projects, full-time opportunities, and exciting collaborations.
-              Whether you need an HRMS system, a SaaS dashboard, or a business website — let&apos;s
+              Whether you need an enterprise banking platform, a healthcare management system, or a business website — let's
               build something great together.
             </p>
 
@@ -108,22 +108,22 @@ export default function Contact() {
                   whileHover={{ x: 4 }}
                   className="flex items-center gap-4"
                 >
-                  <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#4F46E5]/10 to-[#06B6D4]/10 flex items-center justify-center text-[#4F46E5] flex-shrink-0">
+                  <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#2563EB]/20 to-[#06B6D4]/20 flex items-center justify-center text-[#2563EB] flex-shrink-0">
                     {item.icon}
                   </div>
                   <div>
-                    <p className="text-xs text-[#9CA3AF] font-medium">{item.label}</p>
+                    <p className="text-xs text-[#94A3B8] font-medium">{item.label}</p>
                     {item.href ? (
                       <a
                         href={item.href}
                         target={item.href.startsWith('http') ? '_blank' : undefined}
                         rel={item.href.startsWith('http') ? 'noreferrer' : undefined}
-                        className="text-sm font-medium text-[#374151] hover:text-[#4F46E5] transition-colors"
+                        className="text-sm font-medium text-[#CBD5E1] hover:text-[#2563EB] transition-colors"
                       >
                         {item.value}
                       </a>
                     ) : (
-                      <span className="text-sm font-medium text-[#374151]">{item.value}</span>
+                      <span className="text-sm font-medium text-[#CBD5E1]">{item.value}</span>
                     )}
                   </div>
                 </motion.div>
@@ -138,19 +138,19 @@ export default function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="bg-white border border-gray-100 rounded-3xl p-8 shadow-sm">
+            <div className="bg-[#1E293B] border border-[#334155] rounded-3xl p-8 shadow-sm">
               {submitted ? (
                 <div className="text-center py-8">
                   <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <FaPaperPlane size={24} className="text-green-500" />
                   </div>
-                  <h4 className="text-lg font-bold text-[#111827] mb-2">Message Sent!</h4>
-                  <p className="text-[#6B7280] text-sm mb-6">
-                    Thanks for reaching out. I&apos;ll get back to you as soon as possible.
+                  <h4 className="text-lg font-bold text-white mb-2">Message Sent!</h4>
+                  <p className="text-[#94A3B8] text-sm mb-6">
+                    Thanks for reaching out. I'll get back to you as soon as possible.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="px-6 py-2.5 border-2 border-[#4F46E5] text-[#4F46E5] text-sm font-semibold rounded-xl hover:bg-[#4F46E5] hover:text-white transition-all"
+                    className="px-6 py-2.5 border-2 border-[#2563EB] text-[#2563EB] text-sm font-semibold rounded-xl hover:bg-[#2563EB] hover:text-white transition-all"
                   >
                     Send Another
                   </button>
@@ -158,7 +158,7 @@ export default function Contact() {
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5">
                   <div>
-                    <label className="block text-sm font-medium text-[#374151] mb-1.5">
+                    <label className="block text-sm font-medium text-[#CBD5E1] mb-1.5">
                       Your Name
                     </label>
                     <input
@@ -168,11 +168,11 @@ export default function Contact() {
                       onChange={handleChange}
                       required
                       placeholder="e.g. Rahul Sharma"
-                      className="w-full px-4 py-3 bg-[#F9FAFB] border border-gray-200 rounded-xl text-[#111827] text-sm placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/30 focus:border-[#4F46E5] transition-all"
+                      className="w-full px-4 py-3 bg-[#0F172A] border border-[#334155] rounded-xl text-white text-sm placeholder-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] transition-all"
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-medium text-[#374151] mb-1.5">
+                    <label className="block text-sm font-medium text-[#CBD5E1] mb-1.5">
                       Email Address
                     </label>
                     <input
@@ -182,11 +182,11 @@ export default function Contact() {
                       onChange={handleChange}
                       required
                       placeholder="rahul@example.com"
-                      className="w-full px-4 py-3 bg-[#F9FAFB] border border-gray-200 rounded-xl text-[#111827] text-sm placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/30 focus:border-[#4F46E5] transition-all"
+                      className="w-full px-4 py-3 bg-[#0F172A] border border-[#334155] rounded-xl text-white text-sm placeholder-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] transition-all"
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-medium text-[#374151] mb-1.5">
+                    <label className="block text-sm font-medium text-[#CBD5E1] mb-1.5">
                       Message
                     </label>
                     <textarea
@@ -196,13 +196,13 @@ export default function Contact() {
                       required
                       rows={5}
                       placeholder="Tell me about your project or opportunity..."
-                      className="w-full px-4 py-3 bg-[#F9FAFB] border border-gray-200 rounded-xl text-[#111827] text-sm placeholder-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/30 focus:border-[#4F46E5] transition-all resize-none"
+                      className="w-full px-4 py-3 bg-[#0F172A] border border-[#334155] rounded-xl text-white text-sm placeholder-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] transition-all resize-none"
                     />
                   </div>
                   <button
                     type="submit"
                     disabled={loading}
-                    className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#4F46E5] text-white font-semibold rounded-xl shadow-lg shadow-[#4F46E5]/20 hover:bg-[#4338CA] disabled:opacity-60 disabled:cursor-not-allowed transition-all duration-200 active:scale-95"
+                    className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#2563EB] text-white font-semibold rounded-xl shadow-lg shadow-[#2563EB]/20 hover:bg-[#1D4ED8] disabled:opacity-60 disabled:cursor-not-allowed transition-all duration-200 active:scale-95"
                   >
                     {loading ? (
                       <>

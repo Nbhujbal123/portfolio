@@ -10,7 +10,7 @@ import Footer from './components/Footer'
 
 function App() {
   return (
-    <div className="bg-[#F9FAFB] text-[#111827] font-sans">
+    <div className="bg-[#0F172A] text-white font-sans min-h-screen">
       <Navbar />
       <main>
         <Hero />

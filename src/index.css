@@ -2,10 +2,11 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #4F46E5;
+  --color-primary: #2563EB;
   --color-accent: #06B6D4;
-  --color-dark: #111827;
-  --color-light: #F9FAFB;
+  --color-dark: #0F172A;
+  --color-light: #F8FAFC;
+  --color-card: #1E293B;
   --font-sans: 'Inter', 'Poppins', system-ui, sans-serif;
 }
 
@@ -19,13 +20,33 @@ html {
 
 body {
   font-family: 'Inter', 'Poppins', sans-serif;
-  background-color: #F9FAFB;
-  color: #111827;
+  background-color: #0F172A;
+  color: #F8FAFC;
   margin: 0;
   padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 #root {
   width: 100%;
   text-align: left;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F172A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
 }

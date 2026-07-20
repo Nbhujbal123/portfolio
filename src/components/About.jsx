@@ -1,26 +1,26 @@
 import { motion } from 'framer-motion'
-import { FaCode, FaLaptopCode, FaGraduationCap, FaMapMarkerAlt } from 'react-icons/fa'
+import { FaCode, FaLaptopCode, FaBriefcase, FaMapMarkerAlt } from 'react-icons/fa'
 
 const highlights = [
   {
-    icon: <FaGraduationCap size={22} />,
-    title: 'MCA — 4th Semester',
-    desc: 'Pursuing Master of Computer Applications with focus on software engineering and web development.',
+    icon: <FaBriefcase size={22} />,
+    title: '2.7+ Years Experience',
+    desc: 'Building scalable enterprise applications in Banking and Healthcare domains.',
   },
   {
     icon: <FaLaptopCode size={22} />,
-    title: 'Full MERN Stack Developer',
-    desc: 'Building end-to-end web apps with React, Node.js, Django, and PostgreSQL / MongoDB.',
+    title: 'Java Full Stack Developer',
+    desc: 'Specializing in Java, Spring Boot, Microservices, React.js, and cloud-native architectures.',
   },
   {
     icon: <FaCode size={22} />,
-    title: 'HRMS & SaaS Builder',
-    desc: 'Designed role-based HRMS portals and multi-tenant SaaS restaurant management systems.',
+    title: 'Enterprise Applications',
+    desc: 'Delivering secure, scalable software for Barclays Bank and Medicaid Management Systems.',
   },
   {
     icon: <FaMapMarkerAlt size={22} />,
-    title: 'Nagpur, India',
-    desc: 'Based in Nagpur, Maharashtra — open to remote opportunities and collaborations globally.',
+    title: 'Pune, Maharashtra',
+    desc: 'Based in Pune — open to opportunities across India and remote collaborations.',
   },
 ]
 
@@ -35,7 +35,7 @@ const fadeUp = {
 
 export default function About() {
   return (
-    <section id="about" className="py-24 bg-white">
+    <section id="about" className="py-24 bg-[#0F172A]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Section heading */}
@@ -46,13 +46,13 @@ export default function About() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <p className="text-[#4F46E5] font-semibold text-sm uppercase tracking-widest mb-2">
+          <p className="text-[#2563EB] font-semibold text-sm uppercase tracking-widest mb-2">
             Get to know me
           </p>
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#111827] mb-4">
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
             About Me
           </h2>
-          <div className="w-16 h-1 bg-gradient-to-r from-[#4F46E5] to-[#06B6D4] rounded-full mx-auto" />
+          <div className="w-16 h-1 bg-gradient-to-r from-[#2563EB] to-[#06B6D4] rounded-full mx-auto" />
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -64,43 +64,36 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h3 className="text-2xl font-bold text-[#111827] mb-5">
-              Hi, I&apos;m{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4F46E5] to-[#06B6D4]">
+            <h3 className="text-2xl font-bold text-white mb-5">
+              Hi, I'm{' '}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#2563EB] to-[#06B6D4]">
                 Nikhil Bhujbal
               </span>
             </h3>
-            <div className="space-y-4 text-[#6B7280] text-[15px] leading-relaxed">
+            <div className="space-y-4 text-[#94A3B8] text-[15px] leading-relaxed">
               <p>
-                I am an <strong className="text-[#111827]">MCA student and Full MERN Stack Developer</strong> with
-                a strong passion for building modern, efficient, and user-friendly web applications.
-                I specialise in creating scalable solutions that solve real-world business problems.
+                I am a <strong className="text-white">Java Full Stack Developer</strong> with 2.7+ years of experience
+                building scalable enterprise applications in Banking and Healthcare domains.
               </p>
               <p>
-                My expertise lies in developing <strong className="text-[#111827]">HRMS systems</strong>,
-                interactive dashboards, and business-grade SaaS platforms. I work across the full stack —
-                from crafting polished React frontends to architecting robust backends with{' '}
-                <strong className="text-[#111827]">Node.js, Express.js</strong>, and{' '}
-                <strong className="text-[#111827]">Django</strong>, backed by{' '}
-                <strong className="text-[#111827]">PostgreSQL</strong> and <strong className="text-[#111827]">MongoDB</strong>.
+                I specialize in <strong className="text-white">Java, Spring Boot, Microservices, REST APIs, React.js, Angular,
+                PostgreSQL, OracleDB, AWS, Docker, and CI/CD pipelines</strong>.
               </p>
               <p>
-                I am deeply interested in building enterprise software — particularly HR portals, admin
-                dashboards, and multi-tenant SaaS products. I focus on clean code, great UX, and
-                maintainable architecture.
+                I enjoy solving complex backend problems, building responsive frontend applications, and delivering
+                secure, scalable software following <strong className="text-white">Agile methodologies</strong>.
               </p>
               <p>
-                Currently working at <strong className="text-[#4F46E5]">Kavya Infoweb Pvt. Ltd.</strong> where
-                I contribute to frontend development, responsive UI design, and role-based application
-                architecture using React and Tailwind CSS.
+                Currently working at <strong className="text-[#2563EB]">VENTAS SOFTECH PVT LTD</strong> where I contribute to
+                enterprise banking platforms and healthcare management systems.
               </p>
             </div>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              {['React', 'Node.js', 'Django', 'PostgreSQL', 'MongoDB', 'Tailwind CSS'].map((tag) => (
+              {['Java', 'Spring Boot', 'Microservices', 'React.js', 'AWS', 'Docker'].map((tag) => (
                 <span
                   key={tag}
-                  className="px-4 py-1.5 bg-[#EEF2FF] text-[#4F46E5] text-sm font-medium rounded-full"
+                  className="px-4 py-1.5 bg-[#1E293B] text-[#2563EB] text-sm font-medium rounded-full border border-[#334155]"
                 >
                   {tag}
                 </span>
@@ -118,13 +111,13 @@ export default function About() {
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true }}
-                className="bg-[#F9FAFB] border border-gray-100 rounded-2xl p-5 hover:shadow-lg hover:shadow-[#4F46E5]/8 hover:-translate-y-1 transition-all duration-300"
+                className="bg-[#1E293B] border border-[#334155] rounded-2xl p-5 hover:shadow-lg hover:shadow-[#2563EB]/8 hover:-translate-y-1 transition-all duration-300"
               >
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#4F46E5]/10 to-[#06B6D4]/10 flex items-center justify-center text-[#4F46E5] mb-3">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2563EB]/20 to-[#06B6D4]/20 flex items-center justify-center text-[#2563EB] mb-3">
                   {item.icon}
                 </div>
-                <h4 className="text-[#111827] font-semibold text-sm mb-1">{item.title}</h4>
-                <p className="text-[#9CA3AF] text-xs leading-relaxed">{item.desc}</p>
+                <h4 className="text-white font-semibold text-sm mb-1">{item.title}</h4>
+                <p className="text-[#94A3B8] text-xs leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
           </div>

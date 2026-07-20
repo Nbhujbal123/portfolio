@@ -1,53 +1,99 @@
 import { motion } from 'framer-motion'
 import {
-  FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaGithub, FaFigma, FaDatabase,
+  FaJava, FaJs, FaDatabase, FaReact, FaNodeJs, FaGithub, FaDocker, FaAws, FaCss3Alt,
 } from 'react-icons/fa'
 import {
-  SiTailwindcss, SiExpress, SiMongodb, SiPostman, SiNetlify,
+  SiSpringboot, SiHibernate, SiExpress, SiRedux, SiAngular, SiHtml5, SiBootstrap,
+  SiPostgresql, SiMysql, SiMongodb, SiJenkins, SiPostman, SiGit,
 } from 'react-icons/si'
 import { VscVscode } from 'react-icons/vsc'
 
 const groups = [
   {
-    label: 'Frontend',
-    color: '#4F46E5',
-    bg: '#EEF2FF',
+    label: 'Languages',
+    color: '#2563EB',
+    bg: '#1E3A5F',
     skills: [
-      { name: 'HTML5', icon: <FaHtml5 size={28} className="text-orange-500" /> },
-      { name: 'CSS3', icon: <FaCss3Alt size={28} className="text-blue-500" /> },
+      { name: 'Java 17', icon: <FaJava size={28} className="text-orange-500" /> },
       { name: 'JavaScript', icon: <FaJs size={28} className="text-yellow-400" /> },
-      { name: 'React', icon: <FaReact size={28} className="text-cyan-400" /> },
-      { name: 'Tailwind CSS', icon: <SiTailwindcss size={28} className="text-cyan-500" /> },
+      { name: 'SQL', icon: <FaDatabase size={28} className="text-[#2563EB]" /> },
     ],
   },
   {
     label: 'Backend',
-    color: '#0891B2',
-    bg: '#E0F2FE',
+    color: '#06B6D4',
+    bg: '#164E63',
     skills: [
+      { name: 'Spring Boot', icon: <SiSpringboot size={28} className="text-green-500" /> },
+      { name: 'Hibernate', icon: <SiHibernate size={28} className="text-red-500" /> },
       { name: 'Node.js', icon: <FaNodeJs size={28} className="text-green-600" /> },
-      { name: 'Express.js', icon: <SiExpress size={28} className="text-gray-700" /> },
-      { name: 'REST API', icon: <FaDatabase size={28} className="text-[#4F46E5]" /> },
+      { name: 'Express.js', icon: <SiExpress size={28} className="text-gray-300" /> },
+    ],
+  },
+  {
+    label: 'Frontend',
+    color: '#8B5CF6',
+    bg: '#4C1D95',
+    skills: [
+      { name: 'React.js', icon: <FaReact size={28} className="text-cyan-400" /> },
+      { name: 'Redux', icon: <SiRedux size={28} className="text-purple-500" /> },
+      { name: 'Angular 15', icon: <SiAngular size={28} className="text-red-500" /> },
+      { name: 'HTML5', icon: <SiHtml5 size={28} className="text-orange-500" /> },
+      { name: 'CSS3', icon: <FaCss3Alt size={28} className="text-blue-500" /> },
+      { name: 'Bootstrap', icon: <SiBootstrap size={28} className="text-purple-600" /> },
     ],
   },
   {
     label: 'Database',
-    color: '#059669',
-    bg: '#ECFDF5',
+    color: '#10B981',
+    bg: '#064E3B',
     skills: [
-      { name: 'MongoDB', icon: <SiMongodb size={28} className="text-green-600" /> },
+      { name: 'PostgreSQL', icon: <SiPostgresql size={28} className="text-blue-600" /> },
+      { name: 'MySQL', icon: <SiMysql size={28} className="text-orange-500" /> },
+      { name: 'MongoDB', icon: <SiMongodb size={28} className="text-green-500" /> },
+      { name: 'OracleDB', icon: <FaDatabase size={28} className="text-red-500" /> },
+      { name: 'MSSQL', icon: <FaDatabase size={28} className="text-gray-300" /> },
+    ],
+  },
+  {
+    label: 'Cloud & DevOps',
+    color: '#F59E0B',
+    bg: '#78350F',
+    skills: [
+      { name: 'AWS', icon: <FaAws size={28} className="text-orange-400" /> },
+      { name: 'Docker', icon: <FaDocker size={28} className="text-blue-400" /> },
+      { name: 'Jenkins', icon: <SiJenkins size={28} className="text-red-500" /> },
+    ],
+  },
+  {
+    label: 'Testing',
+    color: '#EC4899',
+    bg: '#831843',
+    skills: [
+      { name: 'JUnit', icon: <FaJava size={28} className="text-red-500" /> },
+      { name: 'Mockito', icon: <FaJava size={28} className="text-green-500" /> },
+      { name: 'PowerMockito', icon: <FaJava size={28} className="text-purple-500" /> },
     ],
   },
   {
     label: 'Tools',
-    color: '#7C3AED',
-    bg: '#F5F3FF',
+    color: '#6366F1',
+    bg: '#312E81',
     skills: [
-      { name: 'GitHub', icon: <FaGithub size={28} className="text-gray-800" /> },
-      { name: 'VS Code', icon: <VscVscode size={28} className="text-blue-500" /> },
-      { name: 'Figma', icon: <FaFigma size={28} className="text-pink-500" /> },
-      { name: 'Netlify', icon: <SiNetlify size={28} className="text-teal-500" /> },
+      { name: 'Git', icon: <SiGit size={28} className="text-orange-500" /> },
+      { name: 'GitHub', icon: <FaGithub size={28} className="text-gray-300" /> },
       { name: 'Postman', icon: <SiPostman size={28} className="text-orange-500" /> },
+      { name: 'VS Code', icon: <VscVscode size={28} className="text-blue-400" /> },
+    ],
+  },
+  {
+    label: 'Architecture',
+    color: '#14B8A6',
+    bg: '#134E4A',
+    skills: [
+      { name: 'Microservices', icon: <FaNodeJs size={28} className="text-green-500" /> },
+      { name: 'REST APIs', icon: <SiExpress size={28} className="text-gray-300" /> },
+      { name: 'Event Driven', icon: <FaReact size={28} className="text-cyan-400" /> },
     ],
   },
 ]
@@ -64,7 +110,7 @@ const cardVariants = {
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 bg-[#F9FAFB]">
+    <section id="skills" className="py-24 bg-[#0F172A]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Heading */}
@@ -75,13 +121,13 @@ export default function Skills() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <p className="text-[#4F46E5] font-semibold text-sm uppercase tracking-widest mb-2">
-            What I work with
+          <p className="text-[#2563EB] font-semibold text-sm uppercase tracking-widest mb-2">
+            Technical Proficiency
           </p>
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#111827] mb-4">
-            Skills &amp; Technologies
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
+            Skills & Technologies
           </h2>
-          <div className="w-16 h-1 bg-gradient-to-r from-[#4F46E5] to-[#06B6D4] rounded-full mx-auto" />
+          <div className="w-16 h-1 bg-gradient-to-r from-[#2563EB] to-[#06B6D4] rounded-full mx-auto" />
         </motion.div>
 
         {/* Skill Groups */}
@@ -102,7 +148,7 @@ export default function Skills() {
                 >
                   {group.label}
                 </span>
-                <div className="flex-1 h-px bg-gray-200" />
+                <div className="flex-1 h-px bg-[#334155]" />
               </div>
 
               {/* Skill cards */}
@@ -116,10 +162,10 @@ export default function Skills() {
                     whileInView="visible"
                     viewport={{ once: true }}
                     whileHover={{ y: -4, scale: 1.04 }}
-                    className="flex flex-col items-center justify-center gap-2 w-24 h-24 bg-white rounded-2xl shadow-sm shadow-black/5 border border-gray-100 hover:shadow-md hover:shadow-[#4F46E5]/10 transition-all duration-200 cursor-default"
+                    className="flex flex-col items-center justify-center gap-2 w-24 h-24 bg-[#1E293B] rounded-2xl shadow-sm shadow-black/10 border border-[#334155] hover:shadow-md hover:shadow-[#2563EB]/10 transition-all duration-200 cursor-default"
                   >
                     {skill.icon}
-                    <span className="text-xs font-medium text-[#374151] text-center leading-tight">
+                    <span className="text-xs font-medium text-[#94A3B8] text-center leading-tight">
                       {skill.name}
                     </span>
                   </motion.div>
