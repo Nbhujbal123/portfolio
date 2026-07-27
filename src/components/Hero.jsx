@@ -71,8 +71,8 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
               className="text-[#94A3B8] text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8"
-            >
-              2.7+ Years of Experience building enterprise applications using{' '}
+           >
+              2+ Years of Experience building enterprise applications using{' '}
               <span className="text-[#2563EB] font-semibold">Java</span>,{' '}
               <span className="text-[#2563EB] font-semibold">Spring Boot</span>,{' '}
               <span className="text-[#2563EB] font-semibold">Microservices</span>,{' '}
@@ -165,7 +165,7 @@ export default function Hero() {
                 transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
                 className="absolute -bottom-4 -left-4 bg-[#1E293B] rounded-xl px-3 py-2 shadow-lg shadow-black/20 border border-[#334155]"
               >
-                <span className="text-xs font-semibold text-[#06B6D4]">2.7+ Yrs Exp</span>
+                <span className="text-xs font-semibold text-[#06B6D4]">2+ Yrs Exp</span>
               </motion.div>
             </div>
           </motion.div>

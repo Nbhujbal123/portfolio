@@ -38,7 +38,7 @@ export default function Resume() {
             </div>
 
             <h3 className="text-2xl font-bold text-white mb-2">Nikhil Bhujbal</h3>
-            <p className="text-[#94A3B8] mb-2">Java Full Stack Developer · 2.7+ Years Experience</p>
+            <p className="text-[#94A3B8] mb-2">Java Full Stack Developer · 2+ Years Experience</p>
             <p className="text-[#94A3B8] text-sm mb-8">
               Java · Spring Boot · Microservices · React.js · AWS · Docker
             </p>
@@ -46,7 +46,7 @@ export default function Resume() {
             {/* Highlights */}
             <div className="grid grid-cols-3 gap-4 mb-8">
               {[
-                { label: 'Experience', value: '2.7+ Yrs' },
+                { label: 'Experience', value: '2+ Yrs' },
                 { label: 'Projects', value: 'Enterprise' },
                 { label: 'Skills', value: '25+' },
               ].map((stat) => (

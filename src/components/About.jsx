@@ -4,7 +4,7 @@ import { FaCode, FaLaptopCode, FaBriefcase, FaMapMarkerAlt } from 'react-icons/f
 const highlights = [
   {
     icon: <FaBriefcase size={22} />,
-    title: '2.7+ Years Experience',
+    title: '2+ Years Experience',
     desc: 'Building scalable enterprise applications in Banking and Healthcare domains.',
   },
   {
@@ -72,7 +72,7 @@ export default function About() {
             </h3>
             <div className="space-y-4 text-[#94A3B8] text-[15px] leading-relaxed">
               <p>
-                I am a <strong className="text-white">Java Full Stack Developer</strong> with 2.7+ years of experience
+                I am a <strong className="text-white">Java Full Stack Developer</strong> with 2+ years of experience
                 building scalable enterprise applications in Banking and Healthcare domains.
               </p>
               <p>
