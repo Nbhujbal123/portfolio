@@ -9,13 +9,13 @@ const highlights = [
   },
   {
     icon: <FaLaptopCode size={22} />,
-    title: 'Java Full Stack Developer',
-    desc: 'Specializing in Java, Spring Boot, Microservices, React.js, and cloud-native architectures.',
+    title: 'MERN Stack Developer',
+    desc: 'Building full-stack web applications with MongoDB, Express.js, React, and Node.js.',
   },
   {
     icon: <FaCode size={22} />,
     title: 'Enterprise Applications',
-    desc: 'Delivering secure, scalable software for Barclays Bank and Medicaid Management Systems.',
+    desc: 'Contributing to full-stack web application development at KIPL Pvt Ltd.',
   },
   {
     icon: <FaMapMarkerAlt size={22} />,
@@ -72,25 +72,24 @@ export default function About() {
             </h3>
             <div className="space-y-4 text-[#94A3B8] text-[15px] leading-relaxed">
               <p>
-                I am a <strong className="text-white">Java Full Stack Developer</strong> with 2+ years of experience
-                building scalable enterprise applications in Banking and Healthcare domains.
+                I am a <strong className="text-white">MERN Stack Developer</strong> with 2+ years of experience
+                building full-stack web applications at <strong className="text-[#2563EB]">KIPL Pvt Ltd</strong>.
               </p>
               <p>
-                I specialize in <strong className="text-white">Java, Spring Boot, Microservices, REST APIs, React.js, Angular,
-                PostgreSQL, OracleDB, AWS, Docker, and CI/CD pipelines</strong>.
+                I work with the <strong className="text-white">MERN stack: MongoDB, Express.js, React, and Node.js</strong>,
+                along with JavaScript, REST APIs, Git, and responsive web technologies.
               </p>
               <p>
-                I enjoy solving complex backend problems, building responsive frontend applications, and delivering
-                secure, scalable software following <strong className="text-white">Agile methodologies</strong>.
+                I enjoy building responsive interfaces, developing backend APIs, and connecting application services
+                to reliable data storage.
               </p>
               <p>
-                Currently working at <strong className="text-[#2563EB]">VENTAS SOFTECH PVT LTD</strong> where I contribute to
-                enterprise banking platforms and healthcare management systems.
+                I currently work at <strong className="text-[#2563EB]">KIPL Pvt Ltd</strong> as a MERN Stack Developer.
               </p>
             </div>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              {['Java', 'Spring Boot', 'Microservices', 'React.js', 'AWS', 'Docker'].map((tag) => (
+              {['MongoDB', 'Express.js', 'React', 'Node.js', 'JavaScript', 'REST APIs'].map((tag) => (
                 <span
                   key={tag}
                   className="px-4 py-1.5 bg-[#1E293B] text-[#2563EB] text-sm font-medium rounded-full border border-[#334155]"

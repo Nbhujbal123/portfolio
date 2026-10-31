@@ -35,7 +35,7 @@ export default function Footer() {
               Nikhil<span className="text-[#06B6D4]">.</span>
             </a>
             <p className="text-[#94A3B8] text-sm mt-2">
-              Java Full Stack Developer · 2+ Years Experience · Pune, India
+              MERN Stack Developer · 2+ Years Experience · KIPL Pvt Ltd · Pune, India
             </p>
           </motion.div>
 

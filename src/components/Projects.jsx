@@ -1,29 +1,24 @@
 import { motion } from 'framer-motion'
-import { FaExternalLinkAlt, FaGithub, FaJava, FaAws } from 'react-icons/fa'
-import { SiSpringboot, SiReact, SiPostgresql, SiDocker } from 'react-icons/si'
+import { FaExternalLinkAlt, FaGithub, FaNodeJs } from 'react-icons/fa'
+import { SiExpress, SiReact, SiMongodb } from 'react-icons/si'
 
 const projects = [
   {
-    title: 'Barclays Banking Platform',
-    tagline: 'Enterprise Banking Applications — OBVAM, OBPM, OBDX',
+    title: 'Banking Operations Platform',
+    tagline: 'Full-stack tools for banking workflows',
     description:
-      'Enterprise banking platform supporting deposits, withdrawals, payments and migration of legacy banking applications into scalable microservices.',
+      'A full-stack web application supporting common banking workflows with a React interface and Node.js services.',
     features: [
-      'Spring Boot Microservices architecture for banking operations',
-      'React.js frontend modules for banking workflows',
-      'Oracle Database integration for transaction processing',
-      'Docker containerization and AWS deployment',
-      'Jenkins CI/CD pipeline for automated deployments',
-      'JUnit & Mockito testing for code quality assurance',
+      'Responsive React interfaces for banking workflows',
+      'Express.js REST APIs for application features',
+      'MongoDB data storage and retrieval',
+      'Frontend and backend integration',
     ],
     tech: [
-      { name: 'Java', icon: <FaJava className="text-orange-500" /> },
-      { name: 'Spring Boot', icon: <SiSpringboot className="text-green-500" /> },
-      { name: 'Microservices', icon: <SiDocker className="text-blue-400" /> },
+      { name: 'MongoDB', icon: <SiMongodb className="text-green-500" /> },
+      { name: 'Express.js', icon: <SiExpress className="text-gray-300" /> },
       { name: 'React', icon: <SiReact className="text-cyan-400" /> },
-      { name: 'OracleDB', icon: <SiPostgresql className="text-red-500" /> },
-      { name: 'AWS', icon: <FaAws className="text-orange-400" /> },
-      { name: 'Docker', icon: <SiDocker className="text-blue-400" /> },
+      { name: 'Node.js', icon: <FaNodeJs className="text-green-500" /> },
     ],
     badge: 'Enterprise Banking',
     badgeColor: '#2563EB',
@@ -33,23 +28,21 @@ const projects = [
     githubUrl: null,
   },
   {
-    title: 'Medicaid Management Information System',
-    tagline: 'Healthcare Claims Processing & Member Management',
+    title: 'Healthcare Management System',
+    tagline: 'Full-stack tools for healthcare workflows',
     description:
-      'Healthcare claims processing system supporting provider management, member eligibility, reporting and federal compliance.',
+      'A full-stack web application for managing healthcare workflows and presenting information through a responsive dashboard.',
     features: [
-      'Spring Boot backend modules for healthcare operations',
-      'REST APIs for claims processing and member management',
-      'PostgreSQL optimization for large-scale data operations',
-      'React frontend for healthcare dashboards',
-      'Swagger API documentation',
-      'Git version control and collaborative development',
+      'React dashboard for healthcare workflows',
+      'Node.js and Express.js backend APIs',
+      'MongoDB data persistence',
+      'Integrated frontend and backend features',
     ],
     tech: [
-      { name: 'Java', icon: <FaJava className="text-orange-500" /> },
-      { name: 'Spring Boot', icon: <SiSpringboot className="text-green-500" /> },
+      { name: 'MongoDB', icon: <SiMongodb className="text-green-500" /> },
+      { name: 'Express.js', icon: <SiExpress className="text-gray-300" /> },
       { name: 'React', icon: <SiReact className="text-cyan-400" /> },
-      { name: 'PostgreSQL', icon: <SiPostgresql className="text-blue-600" /> },
+      { name: 'Node.js', icon: <FaNodeJs className="text-green-500" /> },
     ],
     badge: 'Healthcare',
     badgeColor: '#06B6D4',

@@ -53,7 +53,7 @@ export default function Hero() {
               transition={{ delay: 0.4 }}
               className="text-lg sm:text-xl text-[#94A3B8] font-medium mb-4"
             >
-              Java Full Stack Developer
+              MERN Stack Developer
             </motion.p>
 
             <motion.div
@@ -72,14 +72,11 @@ export default function Hero() {
               transition={{ delay: 0.5 }}
               className="text-[#94A3B8] text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8"
            >
-              2+ Years of Experience building enterprise applications using{' '}
-              <span className="text-[#2563EB] font-semibold">Java</span>,{' '}
-              <span className="text-[#2563EB] font-semibold">Spring Boot</span>,{' '}
-              <span className="text-[#2563EB] font-semibold">Microservices</span>,{' '}
-              <span className="text-[#06B6D4] font-semibold">React.js</span>,{' '}
-              <span className="text-[#06B6D4] font-semibold">REST APIs</span>,{' '}
-              <span className="text-[#06B6D4] font-semibold">AWS</span> and{' '}
-              <span className="text-[#06B6D4] font-semibold">PostgreSQL</span>.
+              MERN Stack Developer at KIPL Pvt Ltd with 2+ years of experience building full-stack web applications using{' '}
+              <span className="text-[#2563EB] font-semibold">MongoDB</span>,{' '}
+              <span className="text-[#2563EB] font-semibold">Express.js</span>,{' '}
+              <span className="text-[#06B6D4] font-semibold">React</span> and{' '}
+              <span className="text-[#06B6D4] font-semibold">Node.js</span>.
             </motion.p>
 
             {/* CTA Buttons */}
@@ -158,7 +155,7 @@ export default function Hero() {
                 transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
                 className="absolute -top-4 -right-4 bg-[#1E293B] rounded-xl px-3 py-2 shadow-lg shadow-black/20 border border-[#334155]"
               >
-                <span className="text-xs font-semibold text-[#2563EB]">Java Full Stack</span>
+                <span className="text-xs font-semibold text-[#2563EB]">MERN Stack</span>
               </motion.div>
               <motion.div
                 animate={{ y: [0, 8, 0] }}

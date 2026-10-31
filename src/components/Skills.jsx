@@ -1,10 +1,9 @@
 import { motion } from 'framer-motion'
 import {
-  FaJava, FaJs, FaDatabase, FaReact, FaNodeJs, FaGithub, FaDocker, FaAws, FaCss3Alt,
+  FaJs, FaReact, FaNodeJs, FaGithub, FaDocker, FaAws, FaCss3Alt,
 } from 'react-icons/fa'
 import {
-  SiSpringboot, SiHibernate, SiExpress, SiRedux, SiAngular, SiHtml5, SiBootstrap,
-  SiPostgresql, SiMysql, SiMongodb, SiJenkins, SiPostman, SiGit,
+  SiExpress, SiRedux, SiHtml5, SiBootstrap, SiMongodb, SiJenkins, SiPostman, SiGit,
 } from 'react-icons/si'
 import { VscVscode } from 'react-icons/vsc'
 
@@ -14,9 +13,7 @@ const groups = [
     color: '#2563EB',
     bg: '#1E3A5F',
     skills: [
-      { name: 'Java 17', icon: <FaJava size={28} className="text-orange-500" /> },
       { name: 'JavaScript', icon: <FaJs size={28} className="text-yellow-400" /> },
-      { name: 'SQL', icon: <FaDatabase size={28} className="text-[#2563EB]" /> },
     ],
   },
   {
@@ -24,23 +21,20 @@ const groups = [
     color: '#06B6D4',
     bg: '#164E63',
     skills: [
-      { name: 'Spring Boot', icon: <SiSpringboot size={28} className="text-green-500" /> },
-      { name: 'Hibernate', icon: <SiHibernate size={28} className="text-red-500" /> },
       { name: 'Node.js', icon: <FaNodeJs size={28} className="text-green-600" /> },
       { name: 'Express.js', icon: <SiExpress size={28} className="text-gray-300" /> },
     ],
   },
   {
     label: 'Frontend',
-    color: '#8B5CF6',
-    bg: '#4C1D95',
+    color: '#06B6D4',
+    bg: '#164E63',
     skills: [
       { name: 'React.js', icon: <FaReact size={28} className="text-cyan-400" /> },
       { name: 'Redux', icon: <SiRedux size={28} className="text-purple-500" /> },
-      { name: 'Angular 15', icon: <SiAngular size={28} className="text-red-500" /> },
       { name: 'HTML5', icon: <SiHtml5 size={28} className="text-orange-500" /> },
       { name: 'CSS3', icon: <FaCss3Alt size={28} className="text-blue-500" /> },
-      { name: 'Bootstrap', icon: <SiBootstrap size={28} className="text-purple-600" /> },
+      { name: 'Bootstrap', icon: <SiBootstrap size={28} className="text-indigo-400" /> },
     ],
   },
   {
@@ -48,11 +42,7 @@ const groups = [
     color: '#10B981',
     bg: '#064E3B',
     skills: [
-      { name: 'PostgreSQL', icon: <SiPostgresql size={28} className="text-blue-600" /> },
-      { name: 'MySQL', icon: <SiMysql size={28} className="text-orange-500" /> },
       { name: 'MongoDB', icon: <SiMongodb size={28} className="text-green-500" /> },
-      { name: 'OracleDB', icon: <FaDatabase size={28} className="text-red-500" /> },
-      { name: 'MSSQL', icon: <FaDatabase size={28} className="text-gray-300" /> },
     ],
   },
   {
@@ -70,9 +60,7 @@ const groups = [
     color: '#EC4899',
     bg: '#831843',
     skills: [
-      { name: 'JUnit', icon: <FaJava size={28} className="text-red-500" /> },
-      { name: 'Mockito', icon: <FaJava size={28} className="text-green-500" /> },
-      { name: 'PowerMockito', icon: <FaJava size={28} className="text-purple-500" /> },
+      { name: 'Postman', icon: <SiPostman size={28} className="text-orange-500" /> },
     ],
   },
   {
@@ -91,9 +79,7 @@ const groups = [
     color: '#14B8A6',
     bg: '#134E4A',
     skills: [
-      { name: 'Microservices', icon: <FaNodeJs size={28} className="text-green-500" /> },
       { name: 'REST APIs', icon: <SiExpress size={28} className="text-gray-300" /> },
-      { name: 'Event Driven', icon: <FaReact size={28} className="text-cyan-400" /> },
     ],
   },
 ]

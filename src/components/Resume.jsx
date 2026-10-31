@@ -38,9 +38,9 @@ export default function Resume() {
             </div>
 
             <h3 className="text-2xl font-bold text-white mb-2">Nikhil Bhujbal</h3>
-            <p className="text-[#94A3B8] mb-2">Java Full Stack Developer · 2+ Years Experience</p>
+            <p className="text-[#94A3B8] mb-2">MERN Stack Developer · 2+ Years Experience · KIPL Pvt Ltd</p>
             <p className="text-[#94A3B8] text-sm mb-8">
-              Java · Spring Boot · Microservices · React.js · AWS · Docker
+              MongoDB · Express.js · React · Node.js · JavaScript
             </p>
 
             {/* Highlights */}
